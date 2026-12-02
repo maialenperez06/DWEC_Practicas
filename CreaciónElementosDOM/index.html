@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Grupos Vascos - getElementById</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <h1 id="titulo">Grupos musicales vascos</h1>
+        <p id="contador">Total de grupos: 0</p>
+        <form id="formulario-grupo">
+        <label for="nombre-grupo">Nombre:</label>
+        <input type="text" id="nombre-grupo" placeholder="Ej. Gatibu" />
+        <label for="estilo-grupo">Estilo:</label>
+        <select id="estilo-grupo">
+        <option value="Rock">Rock</option>
+        <option value="Punk">Punk</option>
+        <option value="Folk">Folk</option>
+        <option value="Pop">Pop</option>
+        </select>
+        <button type="submit" id="btn-anadir">Añadir grupo</button>
+        </form>
+        <p id="mensaje"></p>
+        <div class="acciones">
+        <button type="button" id="btn-resaltar">Resaltar título</button>
+        <button type="button" id="btn-limpiar">Borrar lista</button>
+        </div>
+        <ul id="lista-grupos"></ul>
+        <script src="js/app.js"></script>
+    </body>
+</html>
