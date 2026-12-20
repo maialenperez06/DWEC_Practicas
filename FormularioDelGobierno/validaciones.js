@@ -96,7 +96,6 @@ function validarConsentimiento(marcado) {
     : 'Debe dar su consentimiento, en el apartado "DECLARACIONES", al tratamiento de sus datos.';
 }
 
-// --- Conexión con el formulario ---
 function mostrarError(id, mensaje) {
   const el = document.getElementById(id);
   if (el) el.textContent = mensaje;
@@ -137,7 +136,6 @@ function validarTodo() {
     ],
   ];
 
-  // Limpia los mensajes de los campos repetidos y del resumen
   mostrarError("errorRepetirContrasena", "");
   mostrarError("errorRepetirEmail", "");
   mostrarError("resumenErrores", "");
