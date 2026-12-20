@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Sede electrónica de Educación</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <main class="contenedor">
+        <header class="cabecera">
+            <p class="organismo">Ministerio de Educación y Formación Profesional</p>
+            <h1>Registro en la sede electrónica</h1>
+            <p>Complete los datos para crear su usuario de acceso.</p>
+        </header>
+
+        <form id="formulario" novalidate>
+            <p class="obligatorio">Los campos marcados con * son obligatorios.</p>
+
+            <fieldset>
+                <legend>Datos del usuario</legend>
+
+                <div class="campo">
+                    <label for="nombre">Nombre *</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej.: María">
+                    <small class="error" id="errorNombre"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="apellido1">Primer apellido *</label>
+                    <input type="text" id="apellido1" name="apellido1" placeholder="Ej.: García">
+                    <small class="error" id="errorApellido1"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="apellido2">Segundo apellido</label>
+                    <input type="text" id="apellido2" name="apellido2" placeholder="Ej.: López">
+                </div>
+
+                <div class="campo">
+                    <label for="fecha">Fecha de nacimiento *</label>
+                    <input type="text" id="fecha" name="fecha" placeholder="dd/mm/aaaa" maxlength="10">
+                    <small class="error" id="errorFecha"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="tipoDocumento">Tipo de documento *</label>
+                    <select id="tipoDocumento" name="tipoDocumento">
+                        <option value="DNI">DNI</option>
+                        <option value="NIE">NIE</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="documento">N.º de documento *</label>
+                    <input type="text" id="documento" name="documento" placeholder="Ej.: 12345678Z">
+                    <small class="error" id="errorDocumento"></small>
+                </div>
+
+                <div class="aviso">
+                    Este identificador se utilizará como usuario de acceso a la Sede electrónica.
+                </div>
+
+                <div class="campo">
+                    <label for="contrasena">Contraseña *</label>
+                    <input type="password" id="contrasena" name="contrasena" placeholder="Escriba una contraseña">
+                    <small class="error" id="errorContrasena"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="repetirContrasena">Repita contraseña *</label>
+                    <input type="password" id="repetirContrasena" name="repetirContrasena" placeholder="Repita la contraseña">
+                    <small class="error" id="errorRepetirContrasena"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="soporte">Número de soporte / IDESP / IXESP *</label>
+                    <input type="text" id="soporte" name="soporte" placeholder="Ej.: ABC123456">
+                    <small class="error" id="errorSoporte"></small>
+                </div>
+
+                <div class="aviso">
+                    Si selecciona DNI deberá informar el IDESP. Si selecciona NIE deberá informar el IXESP para que el sistema pueda verificar sus datos de identidad con la Dirección General de la Policía.
+                    <br><a href="https://www.dnielectronico.es/" target="_blank" rel="noopener">Ayuda sobre identidad</a>
+                    <br>Los datos de nombre y apellidos deben ser exactamente iguales a los que aparecen en el documento de identificación.
+                </div>
+
+                <div class="campo">
+                    <label for="email">Correo electrónico *</label>
+                    <input type="email" id="email" name="email" placeholder="Ej.: nombre@correo.com">
+                    <small class="error" id="errorEmail"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="repetirEmail">Repita correo electrónico *</label>
+                    <input type="email" id="repetirEmail" name="repetirEmail" placeholder="Vuelva a escribir su correo">
+                    <small class="error" id="errorRepetirEmail"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="telefono">Teléfono móvil *</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="Ej.: 612345678">
+                    <small class="error" id="errorTelefono"></small>
+                </div>
+
+                <div class="aviso">
+                    El correo electrónico y el teléfono móvil indicados se utilizarán para recibir comunicaciones relativas a los trámites realizados en esta sede electrónica.
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Declaraciones</legend>
+
+                <div class="declaracion">
+                    <label>
+                        <input type="checkbox" id="declaracion">
+                        Declaro que los datos que figuran en la solicitud de registro son ciertos, asumiendo las responsabilidades que pudieran derivarse de su inexactitud y autorizando al Ministerio de Educación y Formación Profesional la consulta de los mismos en el Sistema de Verificación de Datos de Identidad de la Dirección General de la Policía. *
+                    </label>
+                    <small class="error" id="errorDeclaracion"></small>
+                </div>
+
+                <div class="declaracion">
+                    <label>
+                        <input type="checkbox" id="consentimiento">
+                        Doy mi consentimiento al tratamiento de mis datos personales. *
+                    </label>
+                    <small class="error" id="errorConsentimiento"></small>
+                </div>
+
+                <section class="proteccion">
+                    <h2>Información importante</h2>
+                    <p>Al firmar esta petición queda establecido que usted presta su consentimiento expreso al tratamiento de sus datos personales. Lea, antes de firmar, la información básica.</p>
+
+                    <h3>Información básica</h3>
+                    <p>Los datos personales recogidos serán incorporados en el registro de actividades de tratamiento del Ministerio de Educación y Formación Profesional denominado SEDE ELECTRÓNICA, en cumplimiento del Reglamento General de Protección de Datos.</p>
+                    <ul>
+                        <li><strong>Responsable del tratamiento:</strong> Subsecretaría de Educación y Formación Profesional.</li>
+                        <li><strong>Finalidad:</strong> Registro de los ciudadanos en la sede electrónica del Ministerio para realizar trámites electrónicos.</li>
+                        <li><strong>Legitimación:</strong> Consentimiento del interesado y orden EDU/947/2010, de 13 de abril.</li>
+                        <li><strong>Destinatarios:</strong> No están previstos.</li>
+                        <li><strong>Derechos:</strong> Acceso, rectificación, limitación del tratamiento, portabilidad, oposición y a no ser objeto de decisiones individualizadas.</li>
+                    </ul>
+                    <p>Declaro que he leído la información básica referente a los derechos a ejercitar. Puede consultar la información adicional en la <a href="https://sede.educacion.gob.es/registro-electronico/proteccion-datos" target="_blank" rel="noopener">información sobre protección de datos</a>.</p>
+                </section>
+            </fieldset>
+
+            <div id="resumenErrores" class="resumen-errores" role="alert" aria-live="polite"></div>
+            <div id="mensajeExito" class="mensaje-exito" role="status" aria-live="polite"></div>
+
+            <div class="acciones">
+                <button type="submit">Enviar formulario</button>
+                <button type="reset" class="secundario">Limpiar</button>
+            </div>
+        </form>
+    </main>
+        <script src="validaciones.js"></script>
+
+</body>
+</html>
